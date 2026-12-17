@@ -1,20 +1,28 @@
-/data/
+# Raw loan data
+/data/raw/*
+!/data/raw/README.md
+
+# Loan-level processed data
+/data/processed/monthly_repayments.csv
+
+# Backup files
 /backup/
-*.csv
-sample_perf_*.txt
-sample_orig_*.txt
-*.xlsx
-*.xlsm
-*.pbix
-*.pbit
 *.zip
+
+# Temporary files
 ~$*
+tempCodeRunnerFile.py
+
+# Environment and credentials
 .env
 .env.*
 .venv/
+
+# Python cache
 __pycache__/
 *.pyc
+
+# Editor and system files
 .vscode/
-tempCodeRunnerFile.py
 Thumbs.db
 .DS_Store

@@ -5,6 +5,16 @@
 In Freddie Mac’s 2022 performance sample, the share that improved to under 30 days overdue fell from **41.9% in 2024 to 37.2% in 2025**. Most of the shift was toward staying 30–59 days overdue. The share falling further behind changed little.
 
 ![Power BI dashboard showing next-month outcomes for 22,928 overdue loan observations](screenshots/powerbi_dashboard.png)
+## Explore the Project
+
+| Resource | Access |
+|---|---|
+| Interactive Power BI Dashboard | [Power BI Report (.pbix)](powerbi/Loan%20Repayment%20Analysis.pbix) |
+| Excel Analysis and Validation | [Excel Workbook (.xlsx)](excel/Loan_Repayment_Analysis.xlsx) |
+| Aggregated Datasets | [View Processed Data](data/processed/) |
+| SQL Analysis | [View SQL Scripts](sql/) |
+
+Download the Power BI report and open it in Power BI Desktop to explore the interactive dashboard, apply year and month filters and analyse repayment outcomes.
 
 ## Year-over-year changes
 
@@ -80,4 +90,8 @@ Excel recalculates each share using the count divided by 645. All four shares ma
 
 ![June to July 2024 validation showing all four calculated shares match the source](screenshots/excel_validation.png)
 
-Raw records, generated data and local report files are excluded from the public code package.
+## Data Availability
+
+This repository includes aggregated repayment outcomes, the Excel workbook and the interactive Power BI report. Original loan-level records are excluded due to dataset redistribution considerations and file size.
+
+[Access the original Freddie Mac dataset](https://www.freddiemac.com/research/datasets/sf-loanlevel-dataset)
